@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-20",
+  "status": "OK",
+  "id": 1407,
+  "print_date": "2026-12-20",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "BALLPARK AREAS",
+      "cards": [
+        {
+          "content": "BLEACHERS",
+          "position": 15
+        },
+        {
+          "content": "BULLPEN",
+          "position": 13
+        },
+        {
+          "content": "DUGOUT",
+          "position": 7
+        },
+        {
+          "content": "MOUND",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "title": "LIP MAKEUP FORMATS",
+      "cards": [
+        {
+          "content": "CRAYON",
+          "position": 2
+        },
+        {
+          "content": "GLOSS",
+          "position": 14
+        },
+        {
+          "content": "LINER",
+          "position": 4
+        },
+        {
+          "content": "STAIN",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "title": "MEMBER OF A LOS ANGELES PRO SPORTS TEAM",
+      "cards": [
+        {
+          "content": "ANGEL",
+          "position": 6
+        },
+        {
+          "content": "CLIPPER",
+          "position": 8
+        },
+        {
+          "content": "KING",
+          "position": 0
+        },
+        {
+          "content": "RAM",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "title": "STARTING WITH MINOR IMPERFECTIONS",
+      "cards": [
+        {
+          "content": "CHIPMUNK",
+          "position": 1
+        },
+        {
+          "content": "DENTIST",
+          "position": 5
+        },
+        {
+          "content": "DINGHY",
+          "position": 3
+        },
+        {
+          "content": "NICKEL",
+          "position": 12
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}

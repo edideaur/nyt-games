@@ -1377,6 +1377,103 @@
         ]
       ],
       "makeFree": false
+    },
+    "connections": {
+      "date": "2026-12-16",
+      "status": "OK",
+      "id": 1409,
+      "print_date": "2026-12-16",
+      "editor": "Wyna Liu",
+      "categories": [
+        {
+          "title": "GROUP",
+          "cards": [
+            {
+              "content": "BAND",
+              "position": 6
+            },
+            {
+              "content": "PARTY",
+              "position": 2
+            },
+            {
+              "content": "SQUAD",
+              "position": 13
+            },
+            {
+              "content": "TEAM",
+              "position": 11
+            }
+          ]
+        },
+        {
+          "title": "MAGAZINES",
+          "cards": [
+            {
+              "content": "ESQUIRE",
+              "position": 14
+            },
+            {
+              "content": "TIME",
+              "position": 3
+            },
+            {
+              "content": "VARIETY",
+              "position": 5
+            },
+            {
+              "content": "WIRED",
+              "position": 8
+            }
+          ]
+        },
+        {
+          "title": "SUPER MARIO ___ GAMES",
+          "cards": [
+            {
+              "content": "BROS.",
+              "position": 15
+            },
+            {
+              "content": "GALAXY",
+              "position": 4
+            },
+            {
+              "content": "KART",
+              "position": 9
+            },
+            {
+              "content": "WORLD",
+              "position": 1
+            }
+          ]
+        },
+        {
+          "title": "HOMOPHONES OF WORDS MEANING \"DIMINISHES\"",
+          "cards": [
+            {
+              "content": "LESSONS",
+              "position": 7
+            },
+            {
+              "content": "RESEEDS",
+              "position": 12
+            },
+            {
+              "content": "TAPIRS",
+              "position": 10
+            },
+            {
+              "content": "WAYNE'S",
+              "position": 0
+            }
+          ]
+        }
+      ],
+      "stream": "daily",
+      "tags": [
+        "variant:4x4"
+      ]
     }
   }
 }
