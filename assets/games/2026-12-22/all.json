@@ -961,6 +961,63 @@
         ]
       ],
       "makeFree": false
+    },
+    "spelling-bee": {
+      "date": "2026-12-22",
+      "id": 28237,
+      "center_letter": "h",
+      "outer_letters": "rtwade",
+      "pangrams": [
+        "headwater",
+        "thwarted",
+        "weathered",
+        "wreathed"
+      ],
+      "answers": [
+        "ahead",
+        "arhat",
+        "athwart",
+        "deadhead",
+        "deadheaded",
+        "death",
+        "hard",
+        "hardhat",
+        "hart",
+        "hate",
+        "hated",
+        "hath",
+        "hatha",
+        "hatted",
+        "hawed",
+        "head",
+        "headed",
+        "heat",
+        "heated",
+        "heath",
+        "heed",
+        "heeded",
+        "heehaw",
+        "heehawed",
+        "hewed",
+        "teeth",
+        "teethe",
+        "teethed",
+        "that",
+        "thaw",
+        "thawed",
+        "thee",
+        "theta",
+        "thwart",
+        "what",
+        "wheat",
+        "whee",
+        "whet",
+        "whetted",
+        "whew",
+        "wrath"
+      ],
+      "print_date": "2026-12-22",
+      "editor": "Sam Ezersky"
     }
   }
 }

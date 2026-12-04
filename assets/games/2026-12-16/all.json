@@ -1474,6 +1474,38 @@
       "tags": [
         "variant:4x4"
       ]
+    },
+    "spelling-bee": {
+      "date": "2026-12-16",
+      "id": 28199,
+      "center_letter": "w",
+      "outer_letters": "dhilot",
+      "pangrams": [
+        "withhold"
+      ],
+      "answers": [
+        "hollow",
+        "howl",
+        "twilit",
+        "twill",
+        "twit",
+        "whit",
+        "widow",
+        "widowhood",
+        "width",
+        "wild",
+        "wildwood",
+        "will",
+        "willow",
+        "wilt",
+        "with",
+        "wood",
+        "woohoo",
+        "wool",
+        "woot"
+      ],
+      "print_date": "2026-12-16",
+      "editor": "Sam Ezersky"
     }
   }
 }

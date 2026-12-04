@@ -1353,6 +1353,59 @@
         ]
       ],
       "makeFree": false
+    },
+    "spelling-bee": {
+      "date": "2026-12-19",
+      "id": 28232,
+      "center_letter": "t",
+      "outer_letters": "ehmnpu",
+      "pangrams": [
+        "umpteenth"
+      ],
+      "answers": [
+        "entente",
+        "hunt",
+        "meet",
+        "meetup",
+        "mentee",
+        "mete",
+        "meth",
+        "mute",
+        "mutt",
+        "nepenthe",
+        "pent",
+        "punt",
+        "puppet",
+        "putt",
+        "teem",
+        "teen",
+        "teepee",
+        "teeth",
+        "teethe",
+        "temp",
+        "tempeh",
+        "tempt",
+        "tenement",
+        "tenet",
+        "tent",
+        "tenth",
+        "tepee",
+        "thee",
+        "them",
+        "theme",
+        "then",
+        "thump",
+        "tune",
+        "tuneup",
+        "tutee",
+        "tutu",
+        "umpteen",
+        "unmet",
+        "unmute",
+        "untune"
+      ],
+      "print_date": "2026-12-19",
+      "editor": "Sam Ezersky"
     }
   }
 }
