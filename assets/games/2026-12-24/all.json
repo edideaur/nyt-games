@@ -1406,6 +1406,103 @@
       ],
       "print_date": "2026-12-24",
       "editor": "Sam Ezersky"
+    },
+    "connections": {
+      "date": "2026-12-24",
+      "status": "OK",
+      "id": 1420,
+      "print_date": "2026-12-24",
+      "editor": "Wyna Liu",
+      "categories": [
+        {
+          "title": "JUNCTURE",
+          "cards": [
+            {
+              "content": "CHAPTER",
+              "position": 0
+            },
+            {
+              "content": "PHASE",
+              "position": 15
+            },
+            {
+              "content": "POINT",
+              "position": 3
+            },
+            {
+              "content": "STAGE",
+              "position": 10
+            }
+          ]
+        },
+        {
+          "title": "THINGS CALCULATED IN GEOMETRY",
+          "cards": [
+            {
+              "content": "ANGLE",
+              "position": 11
+            },
+            {
+              "content": "AREA",
+              "position": 5
+            },
+            {
+              "content": "LENGTH",
+              "position": 14
+            },
+            {
+              "content": "VOLUME",
+              "position": 2
+            }
+          ]
+        },
+        {
+          "title": "BREADMAKING VERBS",
+          "cards": [
+            {
+              "content": "BAKE",
+              "position": 13
+            },
+            {
+              "content": "KNEAD",
+              "position": 6
+            },
+            {
+              "content": "PROOF",
+              "position": 8
+            },
+            {
+              "content": "SCORE",
+              "position": 1
+            }
+          ]
+        },
+        {
+          "title": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+          "cards": [
+            {
+              "content": "CLOCKWISE",
+              "position": 7
+            },
+            {
+              "content": "INSPIRATIONAL",
+              "position": 12
+            },
+            {
+              "content": "MASSAGE",
+              "position": 4
+            },
+            {
+              "content": "ULTRASOUND",
+              "position": 9
+            }
+          ]
+        }
+      ],
+      "stream": "daily",
+      "tags": [
+        "variant:4x4"
+      ]
     }
   }
 }

@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-26",
+  "status": "OK",
+  "id": 1417,
+  "print_date": "2026-12-26",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "MOVE UP AND DOWN",
+      "cards": [
+        {
+          "content": "BOB",
+          "position": 0
+        },
+        {
+          "content": "BOP",
+          "position": 6
+        },
+        {
+          "content": "BOUNCE",
+          "position": 11
+        },
+        {
+          "content": "NOD",
+          "position": 3
+        }
+      ]
+    },
+    {
+      "title": "NEGATIVE PREFIXES",
+      "cards": [
+        {
+          "content": "ANTI",
+          "position": 13
+        },
+        {
+          "content": "DIS",
+          "position": 7
+        },
+        {
+          "content": "NON",
+          "position": 2
+        },
+        {
+          "content": "UN",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "title": "KINDS OF JEANS",
+      "cards": [
+        {
+          "content": "BLUE",
+          "position": 8
+        },
+        {
+          "content": "BOYFRIEND",
+          "position": 14
+        },
+        {
+          "content": "MOM",
+          "position": 5
+        },
+        {
+          "content": "SKINNY",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "title": "UNIT OF A POTATO-BASED SNACK",
+      "cards": [
+        {
+          "content": "CHIP",
+          "position": 15
+        },
+        {
+          "content": "FRY",
+          "position": 1
+        },
+        {
+          "content": "SKIN",
+          "position": 9
+        },
+        {
+          "content": "TOT",
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}

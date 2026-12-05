@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-22",
+  "status": "OK",
+  "id": 1418,
+  "print_date": "2026-12-22",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "KINDS OF BEANS",
+      "cards": [
+        {
+          "content": "BUTTER",
+          "position": 0
+        },
+        {
+          "content": "GREEN",
+          "position": 11
+        },
+        {
+          "content": "KIDNEY",
+          "position": 6
+        },
+        {
+          "content": "NAVY",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "title": "PLAY MUSIC OFF THE CUFF",
+      "cards": [
+        {
+          "content": "IMPROVISE",
+          "position": 14
+        },
+        {
+          "content": "JAM",
+          "position": 3
+        },
+        {
+          "content": "NOODLE",
+          "position": 1
+        },
+        {
+          "content": "RIFF",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "title": "THINGS WITH SLATS",
+      "cards": [
+        {
+          "content": "BLINDS",
+          "position": 15
+        },
+        {
+          "content": "CRIB",
+          "position": 5
+        },
+        {
+          "content": "PALLET",
+          "position": 10
+        },
+        {
+          "content": "PARK BENCH",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "title": "ELBOW ___",
+      "cards": [
+        {
+          "content": "GREASE",
+          "position": 2
+        },
+        {
+          "content": "JOINT",
+          "position": 7
+        },
+        {
+          "content": "MACARONI",
+          "position": 4
+        },
+        {
+          "content": "ROOM",
+          "position": 8
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}

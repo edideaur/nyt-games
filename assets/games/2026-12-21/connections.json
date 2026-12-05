@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-21",
+  "status": "OK",
+  "id": 1416,
+  "print_date": "2026-12-21",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "INFORMAL WORDS FOR FOOD",
+      "cards": [
+        {
+          "content": "CHOW",
+          "position": 11
+        },
+        {
+          "content": "EATS",
+          "position": 15
+        },
+        {
+          "content": "GRUB",
+          "position": 3
+        },
+        {
+          "content": "NOSH",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "title": "PARTS OF A VIOLIN",
+      "cards": [
+        {
+          "content": "BRIDGE",
+          "position": 1
+        },
+        {
+          "content": "NECK",
+          "position": 7
+        },
+        {
+          "content": "PEGS",
+          "position": 14
+        },
+        {
+          "content": "STRINGS",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "title": "GYMNASTICS JUMPS",
+      "cards": [
+        {
+          "content": "PIKE",
+          "position": 6
+        },
+        {
+          "content": "SPLIT",
+          "position": 8
+        },
+        {
+          "content": "STRADDLE",
+          "position": 4
+        },
+        {
+          "content": "TUCK",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "title": "ANIMALS THAT CAN PRECEDE THE WORD \"HOLE\"",
+      "cards": [
+        {
+          "content": "FOX",
+          "position": 5
+        },
+        {
+          "content": "PIGEON",
+          "position": 10
+        },
+        {
+          "content": "RABBIT",
+          "position": 0
+        },
+        {
+          "content": "WORM",
+          "position": 2
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}

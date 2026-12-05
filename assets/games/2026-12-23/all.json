@@ -1204,6 +1204,103 @@
       ],
       "print_date": "2026-12-23",
       "editor": "Sam Ezersky"
+    },
+    "connections": {
+      "date": "2026-12-23",
+      "status": "OK",
+      "id": 1421,
+      "print_date": "2026-12-23",
+      "editor": "Wyna Liu",
+      "categories": [
+        {
+          "title": "PIECE OF MUSIC",
+          "cards": [
+            {
+              "content": "CUT",
+              "position": 1
+            },
+            {
+              "content": "NUMBER",
+              "position": 11
+            },
+            {
+              "content": "SONG",
+              "position": 6
+            },
+            {
+              "content": "TRACK",
+              "position": 9
+            }
+          ]
+        },
+        {
+          "title": "ASIAN CURRENCIES",
+          "cards": [
+            {
+              "content": "DONG",
+              "position": 15
+            },
+            {
+              "content": "WON",
+              "position": 2
+            },
+            {
+              "content": "YEN",
+              "position": 10
+            },
+            {
+              "content": "YUAN",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "title": "RECURRING HARRISON FORD CHARACTERS, FAMILIARLY",
+          "cards": [
+            {
+              "content": "HAN",
+              "position": 0
+            },
+            {
+              "content": "INDIANA",
+              "position": 14
+            },
+            {
+              "content": "JACK",
+              "position": 5
+            },
+            {
+              "content": "RICK",
+              "position": 12
+            }
+          ]
+        },
+        {
+          "title": "STARTS OF CITRUS FRUITS",
+          "cards": [
+            {
+              "content": "CLEMENT",
+              "position": 8
+            },
+            {
+              "content": "GRAPE",
+              "position": 7
+            },
+            {
+              "content": "ORANG",
+              "position": 13
+            },
+            {
+              "content": "TANG",
+              "position": 3
+            }
+          ]
+        }
+      ],
+      "stream": "daily",
+      "tags": [
+        "variant:4x4"
+      ]
     }
   }
 }
