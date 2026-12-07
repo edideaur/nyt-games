@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-28",
+  "status": "OK",
+  "id": 1423,
+  "print_date": "2026-12-28",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "DEAL WITH",
+      "cards": [
+        {
+          "content": "ADDRESS",
+          "position": 11
+        },
+        {
+          "content": "FIELD",
+          "position": 5
+        },
+        {
+          "content": "HANDLE",
+          "position": 8
+        },
+        {
+          "content": "TACKLE",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "title": "BOXING PUNCHES",
+      "cards": [
+        {
+          "content": "CROSS",
+          "position": 2
+        },
+        {
+          "content": "HOOK",
+          "position": 4
+        },
+        {
+          "content": "JAB",
+          "position": 12
+        },
+        {
+          "content": "UPPERCUT",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "title": "INTERFACE CONTROLS",
+      "cards": [
+        {
+          "content": "BUTTON",
+          "position": 0
+        },
+        {
+          "content": "KNOB",
+          "position": 6
+        },
+        {
+          "content": "SLIDER",
+          "position": 13
+        },
+        {
+          "content": "SWITCH",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "title": "___SHOT",
+      "cards": [
+        {
+          "content": "HOT",
+          "position": 1
+        },
+        {
+          "content": "MOON",
+          "position": 3
+        },
+        {
+          "content": "RIM",
+          "position": 10
+        },
+        {
+          "content": "SNAP",
+          "position": 7
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}

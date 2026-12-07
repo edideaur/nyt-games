@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-27",
+  "status": "OK",
+  "id": 1419,
+  "print_date": "2026-12-27",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "TOUGH SITUATION",
+      "cards": [
+        {
+          "content": "FIX",
+          "position": 9
+        },
+        {
+          "content": "JAM",
+          "position": 1
+        },
+        {
+          "content": "PICKLE",
+          "position": 13
+        },
+        {
+          "content": "SCRAPE",
+          "position": 4
+        }
+      ]
+    },
+    {
+      "title": "SEEN AROUND A FIREPLACE",
+      "cards": [
+        {
+          "content": "GRATE",
+          "position": 10
+        },
+        {
+          "content": "LOG",
+          "position": 0
+        },
+        {
+          "content": "POKER",
+          "position": 15
+        },
+        {
+          "content": "SCREEN",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "title": "THINGS A DJ MIGHT DO",
+      "cards": [
+        {
+          "content": "LOOP",
+          "position": 14
+        },
+        {
+          "content": "MIX",
+          "position": 8
+        },
+        {
+          "content": "SAMPLE",
+          "position": 7
+        },
+        {
+          "content": "SCRATCH",
+          "position": 5
+        }
+      ]
+    },
+    {
+      "title": "ENDING IN BINDING MATERIALS",
+      "cards": [
+        {
+          "content": "AMICABLE",
+          "position": 12
+        },
+        {
+          "content": "EUROPE",
+          "position": 11
+        },
+        {
+          "content": "HAYWIRE",
+          "position": 2
+        },
+        {
+          "content": "RECORD",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}
