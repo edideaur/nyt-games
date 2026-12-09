@@ -1355,6 +1355,46 @@
         ]
       ],
       "makeFree": false
+    },
+    "spelling-bee": {
+      "date": "2026-12-28",
+      "id": 28075,
+      "center_letter": "o",
+      "outer_letters": "fhlmtu",
+      "pangrams": [
+        "mouthful"
+      ],
+      "answers": [
+        "flout",
+        "fool",
+        "foot",
+        "foul",
+        "holt",
+        "hoof",
+        "hoot",
+        "hotfoot",
+        "loft",
+        "loll",
+        "loom",
+        "loot",
+        "lotto",
+        "lout",
+        "moll",
+        "molt",
+        "moot",
+        "moth",
+        "motto",
+        "mouth",
+        "thou",
+        "tofu",
+        "toll",
+        "tool",
+        "toot",
+        "tooth",
+        "tout"
+      ],
+      "print_date": "2026-12-28",
+      "editor": "Sam Ezersky"
     }
   }
 }

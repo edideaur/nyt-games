@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-29",
+  "status": "OK",
+  "id": 1422,
+  "print_date": "2026-12-29",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "FRUITS",
+      "cards": [
+        {
+          "content": "CHERRY",
+          "position": 3
+        },
+        {
+          "content": "GRAPE",
+          "position": 8
+        },
+        {
+          "content": "ORANGE",
+          "position": 14
+        },
+        {
+          "content": "PLUM",
+          "position": 5
+        }
+      ]
+    },
+    {
+      "title": "THINGS PASSED DOWN THROUGH GENERATIONS",
+      "cards": [
+        {
+          "content": "GENE",
+          "position": 12
+        },
+        {
+          "content": "HEIRLOOM",
+          "position": 4
+        },
+        {
+          "content": "SURNAME",
+          "position": 15
+        },
+        {
+          "content": "TRADITION",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "title": "BEST DIRECTOR WINNING MOVIES OF THE 2010S",
+      "cards": [
+        {
+          "content": "BIRDMAN",
+          "position": 11
+        },
+        {
+          "content": "GRAVITY",
+          "position": 1
+        },
+        {
+          "content": "PARASITE",
+          "position": 13
+        },
+        {
+          "content": "ROMA",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "title": "STARTING WITH COMPLAINING WORDS",
+      "cards": [
+        {
+          "content": "BEEFSTEAK",
+          "position": 7
+        },
+        {
+          "content": "CARPET",
+          "position": 0
+        },
+        {
+          "content": "MOANA",
+          "position": 10
+        },
+        {
+          "content": "OBJECTIVITY",
+          "position": 2
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}
