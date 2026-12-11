@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "id": 28059,
+  "center_letter": "x",
+  "outer_letters": "ceilpt",
+  "pangrams": [
+    "explicit"
+  ],
+  "answers": [
+    "excel",
+    "except",
+    "excite",
+    "exec",
+    "exile",
+    "exit",
+    "expect",
+    "expel",
+    "expellee",
+    "pixel",
+    "pixie",
+    "teletext",
+    "telex",
+    "text",
+    "textile"
+  ],
+  "print_date": "2027-01-01",
+  "editor": "Sam Ezersky"
+}

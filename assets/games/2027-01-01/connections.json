@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-01",
+  "status": "OK",
+  "id": 1410,
+  "print_date": "2027-01-01",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "INVIGORATING ADJECTIVES",
+      "cards": [
+        {
+          "content": "BRIGHT",
+          "position": 10
+        },
+        {
+          "content": "CLEAN",
+          "position": 2
+        },
+        {
+          "content": "CRISP",
+          "position": 13
+        },
+        {
+          "content": "FRESH",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "title": "PARTS OF A MAP",
+      "cards": [
+        {
+          "content": "COMPASS",
+          "position": 11
+        },
+        {
+          "content": "INSET",
+          "position": 15
+        },
+        {
+          "content": "LEGEND",
+          "position": 5
+        },
+        {
+          "content": "SCALE",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "title": "BUTTONS ON A STOPWATCH",
+      "cards": [
+        {
+          "content": "LAP",
+          "position": 12
+        },
+        {
+          "content": "RESET",
+          "position": 4
+        },
+        {
+          "content": "START",
+          "position": 1
+        },
+        {
+          "content": "STOP",
+          "position": 9
+        }
+      ]
+    },
+    {
+      "title": "ANAGRAMS",
+      "cards": [
+        {
+          "content": "LEAST",
+          "position": 14
+        },
+        {
+          "content": "SLATE",
+          "position": 3
+        },
+        {
+          "content": "STEAL",
+          "position": 8
+        },
+        {
+          "content": "TALES",
+          "position": 7
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}
