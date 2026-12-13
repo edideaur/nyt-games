@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-30",
+  "status": "OK",
+  "id": 1430,
+  "print_date": "2026-12-30",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "WITHOUT",
+      "cards": [
+        {
+          "content": "LACKING",
+          "position": 15
+        },
+        {
+          "content": "MINUS",
+          "position": 5
+        },
+        {
+          "content": "OUT OF",
+          "position": 2
+        },
+        {
+          "content": "SANS",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "title": "VERY FAST",
+      "cards": [
+        {
+          "content": "FURIOUS",
+          "position": 9
+        },
+        {
+          "content": "LIGHTNING",
+          "position": 7
+        },
+        {
+          "content": "METEORIC",
+          "position": 14
+        },
+        {
+          "content": "SUPERSONIC",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "title": "ISLE OF ___ PLACES",
+      "cards": [
+        {
+          "content": "DOGS",
+          "position": 6
+        },
+        {
+          "content": "MAN",
+          "position": 1
+        },
+        {
+          "content": "SKYE",
+          "position": 13
+        },
+        {
+          "content": "WIGHT",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "title": "HOMOPHONES OF TERMS FOR FEMALE ANIMALS",
+      "cards": [
+        {
+          "content": "DOUGH",
+          "position": 4
+        },
+        {
+          "content": "PHILLY",
+          "position": 10
+        },
+        {
+          "content": "TIGRIS",
+          "position": 8
+        },
+        {
+          "content": "YOU",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}

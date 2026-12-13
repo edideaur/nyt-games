@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-02",
+  "status": "OK",
+  "id": 1427,
+  "print_date": "2027-01-02",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "FLUB",
+      "cards": [
+        {
+          "content": "BLOW",
+          "position": 12
+        },
+        {
+          "content": "BOBBLE",
+          "position": 9
+        },
+        {
+          "content": "BUMBLE",
+          "position": 1
+        },
+        {
+          "content": "MUFF",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "title": "KINDS OF JARS",
+      "cards": [
+        {
+          "content": "COOKIE",
+          "position": 5
+        },
+        {
+          "content": "MASON",
+          "position": 10
+        },
+        {
+          "content": "SWEAR",
+          "position": 13
+        },
+        {
+          "content": "TIP",
+          "position": 7
+        }
+      ]
+    },
+    {
+      "title": "WOODWORKING TRADES",
+      "cards": [
+        {
+          "content": "CARPENTER",
+          "position": 6
+        },
+        {
+          "content": "COOPER",
+          "position": 3
+        },
+        {
+          "content": "JOINER",
+          "position": 14
+        },
+        {
+          "content": "LUTHIER",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "title": "___MOON GETAWAYS",
+      "cards": [
+        {
+          "content": "BABY",
+          "position": 8
+        },
+        {
+          "content": "BUDDY",
+          "position": 0
+        },
+        {
+          "content": "HONEY",
+          "position": 4
+        },
+        {
+          "content": "MINI",
+          "position": 2
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}
