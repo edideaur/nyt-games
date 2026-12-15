@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-04",
+  "status": "OK",
+  "id": 1426,
+  "print_date": "2027-01-04",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "NO LONGER A BUD",
+      "cards": [
+        {
+          "content": "BLOSSOMING",
+          "position": 14
+        },
+        {
+          "content": "FLOWERING",
+          "position": 12
+        },
+        {
+          "content": "IN BLOOM",
+          "position": 4
+        },
+        {
+          "content": "OPEN",
+          "position": 2
+        }
+      ]
+    },
+    {
+      "title": "STOCK NAMES FOR PETS",
+      "cards": [
+        {
+          "content": "FLUFFY",
+          "position": 10
+        },
+        {
+          "content": "POLLY",
+          "position": 7
+        },
+        {
+          "content": "SPOT",
+          "position": 8
+        },
+        {
+          "content": "WHISKERS",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "title": "BATTERY DESCRIPTORS",
+      "cards": [
+        {
+          "content": "BUTTON",
+          "position": 5
+        },
+        {
+          "content": "DRY CELL",
+          "position": 11
+        },
+        {
+          "content": "LITHIUM",
+          "position": 1
+        },
+        {
+          "content": "RECHARGEABLE",
+          "position": 13
+        }
+      ]
+    },
+    {
+      "title": "ENDING WITH DEODORANT BRANDS",
+      "cards": [
+        {
+          "content": "BACHELOR'S DEGREE",
+          "position": 9
+        },
+        {
+          "content": "BATTLE AXE",
+          "position": 6
+        },
+        {
+          "content": "SMELLS LIKE TEEN SPIRIT",
+          "position": 3
+        },
+        {
+          "content": "TRADE SECRET",
+          "position": 0
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}
