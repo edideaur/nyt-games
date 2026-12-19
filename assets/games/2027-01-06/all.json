@@ -2207,6 +2207,103 @@
       ],
       "print_date": "2027-01-06",
       "editor": "Sam Ezersky"
+    },
+    "connections": {
+      "date": "2027-01-06",
+      "status": "OK",
+      "id": 1437,
+      "print_date": "2027-01-06",
+      "editor": "Wyna Liu",
+      "categories": [
+        {
+          "title": "FORD MODELS",
+          "cards": [
+            {
+              "content": "BRONCO",
+              "position": 12
+            },
+            {
+              "content": "FIESTA",
+              "position": 11
+            },
+            {
+              "content": "MUSTANG",
+              "position": 14
+            },
+            {
+              "content": "TAURUS",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "title": "CELEB NICKNAMES IN 2000S TABLOIDS",
+          "cards": [
+            {
+              "content": "BECKS",
+              "position": 2
+            },
+            {
+              "content": "JLO",
+              "position": 8
+            },
+            {
+              "content": "LEO",
+              "position": 6
+            },
+            {
+              "content": "LILO",
+              "position": 10
+            }
+          ]
+        },
+        {
+          "title": "AGE OF ___",
+          "cards": [
+            {
+              "content": "AQUARIUS",
+              "position": 1
+            },
+            {
+              "content": "CONSENT",
+              "position": 13
+            },
+            {
+              "content": "ENLIGHTENMENT",
+              "position": 7
+            },
+            {
+              "content": "INNOCENCE",
+              "position": 5
+            }
+          ]
+        },
+        {
+          "title": "ENDING IN CEREAL GRAINS",
+          "cards": [
+            {
+              "content": "AVARICE",
+              "position": 0
+            },
+            {
+              "content": "CAPRICORN",
+              "position": 9
+            },
+            {
+              "content": "MISSPELT",
+              "position": 3
+            },
+            {
+              "content": "STOATS",
+              "position": 15
+            }
+          ]
+        }
+      ],
+      "stream": "daily",
+      "tags": [
+        "variant:4x4"
+      ]
     }
   }
 }

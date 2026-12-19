@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-08",
+  "id": 28143,
+  "center_letter": "t",
+  "outer_letters": "adnqru",
+  "pangrams": [
+    "quadrant"
+  ],
+  "answers": [
+    "aquanaut",
+    "arrant",
+    "attar",
+    "aunt",
+    "dart",
+    "data",
+    "daunt",
+    "drat",
+    "natant",
+    "quant",
+    "quanta",
+    "quart",
+    "rant",
+    "ratatat",
+    "rattan",
+    "runt",
+    "tantara",
+    "tantra",
+    "tart",
+    "tartan",
+    "tartar",
+    "taunt",
+    "taut",
+    "tranq",
+    "truant",
+    "tuna",
+    "tundra",
+    "turn",
+    "tutu"
+  ],
+  "print_date": "2027-01-08",
+  "editor": "Sam Ezersky"
+}

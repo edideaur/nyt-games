@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-09",
+  "status": "OK",
+  "id": 1425,
+  "print_date": "2027-01-09",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "KINDS OF LIGHT",
+      "cards": [
+        {
+          "content": "BEAM",
+          "position": 0
+        },
+        {
+          "content": "FLASH",
+          "position": 10
+        },
+        {
+          "content": "GLARE",
+          "position": 15
+        },
+        {
+          "content": "GLOW",
+          "position": 8
+        }
+      ]
+    },
+    {
+      "title": "ARISE (FROM)",
+      "cards": [
+        {
+          "content": "FLOW",
+          "position": 9
+        },
+        {
+          "content": "ISSUE",
+          "position": 13
+        },
+        {
+          "content": "SPRING",
+          "position": 2
+        },
+        {
+          "content": "STEM",
+          "position": 4
+        }
+      ]
+    },
+    {
+      "title": "NATIONAL EMBLEMS",
+      "cards": [
+        {
+          "content": "ANTHEM",
+          "position": 12
+        },
+        {
+          "content": "FLAG",
+          "position": 3
+        },
+        {
+          "content": "MOTTO",
+          "position": 11
+        },
+        {
+          "content": "SEAL",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "title": "ENDING IN PEOPLE IN CHARGE",
+      "cards": [
+        {
+          "content": "ARMCHAIR",
+          "position": 1
+        },
+        {
+          "content": "EMBOSS",
+          "position": 5
+        },
+        {
+          "content": "MISCHIEF",
+          "position": 14
+        },
+        {
+          "content": "NOTEHEAD",
+          "position": 7
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-08",
+  "status": "OK",
+  "id": 1435,
+  "print_date": "2027-01-08",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "SHOW OFF FOR AN AUDIENCE",
+      "cards": [
+        {
+          "content": "EMOTE",
+          "position": 12
+        },
+        {
+          "content": "HAM",
+          "position": 0
+        },
+        {
+          "content": "MUG",
+          "position": 5
+        },
+        {
+          "content": "OVERACT",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "title": "THINGS YOU MIGHT SAY WHEN YOU THROW SOMETHING TO SOMEONE",
+      "cards": [
+        {
+          "content": "CATCH",
+          "position": 4
+        },
+        {
+          "content": "HEADS UP",
+          "position": 14
+        },
+        {
+          "content": "INCOMING",
+          "position": 8
+        },
+        {
+          "content": "THINK FAST",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "title": "THINGS YOU CAN DO TO A CHECKER",
+      "cards": [
+        {
+          "content": "CAPTURE",
+          "position": 13
+        },
+        {
+          "content": "JUMP",
+          "position": 9
+        },
+        {
+          "content": "KING",
+          "position": 2
+        },
+        {
+          "content": "MOVE",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "title": "ENDS OF SHAKESPEARE TITLE CHARACTERS",
+      "cards": [
+        {
+          "content": "BETH",
+          "position": 7
+        },
+        {
+          "content": "EAR",
+          "position": 3
+        },
+        {
+          "content": "HELLO",
+          "position": 6
+        },
+        {
+          "content": "LET",
+          "position": 1
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}

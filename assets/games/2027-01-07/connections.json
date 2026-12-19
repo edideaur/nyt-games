@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-07",
+  "status": "OK",
+  "id": 1440,
+  "print_date": "2027-01-07",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "CONFUSED",
+      "cards": [
+        {
+          "content": "CLUELESS",
+          "position": 1
+        },
+        {
+          "content": "LOST",
+          "position": 5
+        },
+        {
+          "content": "STUMPED",
+          "position": 15
+        },
+        {
+          "content": "THROWN",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "title": "MOUNT ___",
+      "cards": [
+        {
+          "content": "HOOD",
+          "position": 2
+        },
+        {
+          "content": "RAINIER",
+          "position": 9
+        },
+        {
+          "content": "RUSHMORE",
+          "position": 6
+        },
+        {
+          "content": "WHITNEY",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "title": "'70S SONGS OVER EIGHT MINUTES",
+      "cards": [
+        {
+          "content": "AMERICAN PIE",
+          "position": 4
+        },
+        {
+          "content": "FREE BIRD",
+          "position": 14
+        },
+        {
+          "content": "HURRICANE",
+          "position": 7
+        },
+        {
+          "content": "KASHMIR",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "title": "HOMOPHONES OF U.S. CITIES",
+      "cards": [
+        {
+          "content": "BOLDER",
+          "position": 8
+        },
+        {
+          "content": "CHAMPAGNE",
+          "position": 0
+        },
+        {
+          "content": "EERIE",
+          "position": 13
+        },
+        {
+          "content": "JUNO",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}
