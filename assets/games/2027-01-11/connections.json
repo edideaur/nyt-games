@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-11",
+  "status": "OK",
+  "id": 1428,
+  "print_date": "2027-01-11",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "SUBSTANTIAL, AS A MEAL",
+      "cards": [
+        {
+          "content": "FILLING",
+          "position": 13
+        },
+        {
+          "content": "HEARTY",
+          "position": 15
+        },
+        {
+          "content": "HEAVY",
+          "position": 8
+        },
+        {
+          "content": "RICH",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "title": "MATERIALS USED TO FILL GAPS",
+      "cards": [
+        {
+          "content": "CAULK",
+          "position": 9
+        },
+        {
+          "content": "GROUT",
+          "position": 12
+        },
+        {
+          "content": "MORTAR",
+          "position": 2
+        },
+        {
+          "content": "PUTTY",
+          "position": 5
+        }
+      ]
+    },
+    {
+      "title": "SYMBOLS ABOVE NUMBERS ON A KEYBOARD",
+      "cards": [
+        {
+          "content": "AT",
+          "position": 14
+        },
+        {
+          "content": "DOLLAR",
+          "position": 1
+        },
+        {
+          "content": "PERCENT",
+          "position": 10
+        },
+        {
+          "content": "POUND",
+          "position": 7
+        }
+      ]
+    },
+    {
+      "title": "STARTING WITH NUISANCES",
+      "cards": [
+        {
+          "content": "BRATWURST",
+          "position": 11
+        },
+        {
+          "content": "PAINTED",
+          "position": 6
+        },
+        {
+          "content": "PESTLE",
+          "position": 4
+        },
+        {
+          "content": "PILLOW",
+          "position": 3
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}

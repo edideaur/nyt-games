@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-10",
+  "status": "OK",
+  "id": 1439,
+  "print_date": "2027-01-10",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "HAVING INTEGRITY",
+      "cards": [
+        {
+          "content": "JUST",
+          "position": 12
+        },
+        {
+          "content": "SQUARE",
+          "position": 2
+        },
+        {
+          "content": "STAND-UP",
+          "position": 7
+        },
+        {
+          "content": "STRAIGHT",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "title": "ITEMS USED IN A JUG BAND",
+      "cards": [
+        {
+          "content": "COMB",
+          "position": 11
+        },
+        {
+          "content": "JUG",
+          "position": 6
+        },
+        {
+          "content": "SPOONS",
+          "position": 13
+        },
+        {
+          "content": "WASHBOARD",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "title": "HINDER",
+      "cards": [
+        {
+          "content": "CHECK",
+          "position": 3
+        },
+        {
+          "content": "CRAMP",
+          "position": 9
+        },
+        {
+          "content": "HAMPER",
+          "position": 5
+        },
+        {
+          "content": "HAMSTRING",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "title": "PEOPLE WHO THROW THINGS",
+      "cards": [
+        {
+          "content": "BOXER",
+          "position": 8
+        },
+        {
+          "content": "PARTY HOST",
+          "position": 14
+        },
+        {
+          "content": "PITCHER",
+          "position": 1
+        },
+        {
+          "content": "VENTRILOQUIST",
+          "position": 4
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}
