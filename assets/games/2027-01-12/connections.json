@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-12",
+  "status": "OK",
+  "id": 1436,
+  "print_date": "2027-01-12",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "USUAL PRACTICE",
+      "cards": [
+        {
+          "content": "CUSTOM",
+          "position": 8
+        },
+        {
+          "content": "HABIT",
+          "position": 15
+        },
+        {
+          "content": "WAY",
+          "position": 5
+        },
+        {
+          "content": "WONT",
+          "position": 0
+        }
+      ]
+    },
+    {
+      "title": "THINGS A SNAKE DOES",
+      "cards": [
+        {
+          "content": "COIL",
+          "position": 3
+        },
+        {
+          "content": "HISS",
+          "position": 11
+        },
+        {
+          "content": "SHED",
+          "position": 4
+        },
+        {
+          "content": "STRIKE",
+          "position": 14
+        }
+      ]
+    },
+    {
+      "title": "WAYS TO ORDER A STEAK",
+      "cards": [
+        {
+          "content": "BLUE",
+          "position": 1
+        },
+        {
+          "content": "MEDIUM",
+          "position": 13
+        },
+        {
+          "content": "RARE",
+          "position": 10
+        },
+        {
+          "content": "WELL",
+          "position": 6
+        }
+      ]
+    },
+    {
+      "title": "STARTS OF MELONS",
+      "cards": [
+        {
+          "content": "CANT",
+          "position": 2
+        },
+        {
+          "content": "CASA",
+          "position": 12
+        },
+        {
+          "content": "HONEY",
+          "position": 9
+        },
+        {
+          "content": "WATER",
+          "position": 7
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}

@@ -1,0 +1,728 @@
+{
+  "date": "2027-01-12",
+  "data": {
+    "globle": {
+      "date": "2027-01-12",
+      "game": "globle",
+      "index": 57,
+      "name": "Switzerland",
+      "formalName": "Swiss Confederation",
+      "code": "CH",
+      "flag": "🇨🇭",
+      "url": "https://globle.org/"
+    },
+    "wordle": {
+      "date": "2027-01-12",
+      "id": 591,
+      "solution": "slack",
+      "print_date": "2027-01-12",
+      "days_since_launch": 2033,
+      "editor": "Tracy Bennett"
+    },
+    "connections": {
+      "date": "2027-01-12",
+      "status": "OK",
+      "id": 1436,
+      "print_date": "2027-01-12",
+      "editor": "Wyna Liu",
+      "categories": [
+        {
+          "title": "USUAL PRACTICE",
+          "cards": [
+            {
+              "content": "CUSTOM",
+              "position": 8
+            },
+            {
+              "content": "HABIT",
+              "position": 15
+            },
+            {
+              "content": "WAY",
+              "position": 5
+            },
+            {
+              "content": "WONT",
+              "position": 0
+            }
+          ]
+        },
+        {
+          "title": "THINGS A SNAKE DOES",
+          "cards": [
+            {
+              "content": "COIL",
+              "position": 3
+            },
+            {
+              "content": "HISS",
+              "position": 11
+            },
+            {
+              "content": "SHED",
+              "position": 4
+            },
+            {
+              "content": "STRIKE",
+              "position": 14
+            }
+          ]
+        },
+        {
+          "title": "WAYS TO ORDER A STEAK",
+          "cards": [
+            {
+              "content": "BLUE",
+              "position": 1
+            },
+            {
+              "content": "MEDIUM",
+              "position": 13
+            },
+            {
+              "content": "RARE",
+              "position": 10
+            },
+            {
+              "content": "WELL",
+              "position": 6
+            }
+          ]
+        },
+        {
+          "title": "STARTS OF MELONS",
+          "cards": [
+            {
+              "content": "CANT",
+              "position": 2
+            },
+            {
+              "content": "CASA",
+              "position": 12
+            },
+            {
+              "content": "HONEY",
+              "position": 9
+            },
+            {
+              "content": "WATER",
+              "position": 7
+            }
+          ]
+        }
+      ],
+      "stream": "daily",
+      "tags": [
+        "variant:4x4"
+      ]
+    },
+    "strands": {
+      "date": "2027-01-12",
+      "status": "OK",
+      "id": 1256,
+      "printDate": "2027-01-12",
+      "themeWords": [
+        "BLAM",
+        "KABOOM",
+        "KAPOW",
+        "POOF",
+        "THWACK",
+        "WHOOSH",
+        "WHUMP"
+      ],
+      "editor": "Tracy Bennett",
+      "constructors": "Tracy Bennett",
+      "spangram": "SOUNDEFFECTS",
+      "clue": "Comic book cacophony",
+      "startingBoard": [
+        "SOSOTH",
+        "HOWUKW",
+        "MAHNCA",
+        "WLBDMO",
+        "HMPEBO",
+        "KUSFKA",
+        "AWTFPO",
+        "POCEFO"
+      ],
+      "solutions": [
+        "ABED",
+        "ABOMA",
+        "ACME",
+        "ACMES",
+        "AKED",
+        "AKES",
+        "ALBE",
+        "ALMS",
+        "ALPS",
+        "AMBO",
+        "AMEBA",
+        "AMOK",
+        "AUTO",
+        "BAHUT",
+        "BAKE",
+        "BAKED",
+        "BAKES",
+        "BALM",
+        "BALMS",
+        "BAWL",
+        "BAWN",
+        "BEMA",
+        "BEMOCK",
+        "BESMUT",
+        "BEST",
+        "BESTOW",
+        "BHUT",
+        "BLAH",
+        "BLAHS",
+        "BLAM",
+        "BLAW",
+        "BLAWN",
+        "BLAWS",
+        "BOAK",
+        "BOAKED",
+        "BOCK",
+        "BOKE",
+        "BOKED",
+        "BOKES",
+        "BOKO",
+        "BOMA",
+        "BOOK",
+        "BOOKED",
+        "BOOKOO",
+        "BOOM",
+        "BOOMED",
+        "CAME",
+        "CAMES",
+        "CAMO",
+        "CAWK",
+        "COMA",
+        "COMB",
+        "COMBE",
+        "COMBED",
+        "COMBES",
+        "COMBO",
+        "COME",
+        "COMES",
+        "COOK",
+        "COOKED",
+        "COOKOFF",
+        "COOKOFFS",
+        "COOM",
+        "COOMB",
+        "COOMBE",
+        "COOMBES",
+        "COOMED",
+        "COTE",
+        "COTS",
+        "COWK",
+        "COWP",
+        "COWS",
+        "DEFT",
+        "DEMO",
+        "DEMOB",
+        "DEPUTE",
+        "DHAL",
+        "DHOW",
+        "DHOWS",
+        "EBOOK",
+        "EFFECT",
+        "EFFECTS",
+        "EFFED",
+        "EFFS",
+        "EFTS",
+        "ESTOC",
+        "ESTOP",
+        "FEST",
+        "FETS",
+        "FETUS",
+        "FETWA",
+        "HAHS",
+        "HALM",
+        "HALMS",
+        "HAWM",
+        "HAWMS",
+        "HAWS",
+        "HOHA",
+        "HOHS",
+        "HOMA",
+        "HOOSH",
+        "HOWS",
+        "HOWSO",
+        "HUCK",
+        "HUMP",
+        "HUMPED",
+        "HUMPS",
+        "HUMS",
+        "HUNK",
+        "HUPS",
+        "HUSO",
+        "HUSOS",
+        "HUTS",
+        "KAME",
+        "KAMES",
+        "KAWS",
+        "KEBLAH",
+        "KEBLAHS",
+        "KEFS",
+        "KEMB",
+        "KEMBO",
+        "KEPS",
+        "KEST",
+        "KNUT",
+        "KOAP",
+        "KOBO",
+        "KOFF",
+        "KOFFS",
+        "KOWS",
+        "LAHS",
+        "LAWN",
+        "LAWS",
+        "MABE",
+        "MABES",
+        "MACK",
+        "MAKO",
+        "MAKOS",
+        "MALM",
+        "MALMS",
+        "MAWK",
+        "MAWN",
+        "MAWS",
+        "MEFF",
+        "MEFFS",
+        "MESTO",
+        "MHOS",
+        "MOBE",
+        "MOBES",
+        "MOCK",
+        "MOKE",
+        "MOKES",
+        "MOKO",
+        "MOOK",
+        "MOOS",
+        "MOSH",
+        "MOWA",
+        "MOWN",
+        "MOWS",
+        "MUSE",
+        "MUSED",
+        "MUST",
+        "MUTE",
+        "MUTS",
+        "OAKED",
+        "OAKUM",
+        "OAKUMS",
+        "OBES",
+        "OFFS",
+        "OHOS",
+        "OKES",
+        "OMLAH",
+        "OMLAHS",
+        "OOHS",
+        "OWSE",
+        "OWTS",
+        "PAUSE",
+        "PAUSED",
+        "PAWK",
+        "PAWS",
+        "PEBA",
+        "PEST",
+        "PESTO",
+        "PETS",
+        "PFFT",
+        "POAKE",
+        "POAKES",
+        "POKE",
+        "POKED",
+        "POKES",
+        "POOF",
+        "POOK",
+        "POOKA",
+        "POTE",
+        "POTS",
+        "POWS",
+        "PUKA",
+        "PUTS",
+        "SHAH",
+        "SHALM",
+        "SHALMS",
+        "SHAM",
+        "SHAMOS",
+        "SHAW",
+        "SHAWL",
+        "SHAWM",
+        "SHAWMS",
+        "SHAWN",
+        "SHAWS",
+        "SHMO",
+        "SHOAL",
+        "SHOO",
+        "SHOOS",
+        "SHOW",
+        "SHOWN",
+        "SHOWS",
+        "SMUT",
+        "SOHO",
+        "SOHS",
+        "SOMA",
+        "SOOM",
+        "SOTH",
+        "SOUK",
+        "SOUND",
+        "SOUNDEST",
+        "SOUT",
+        "SOUTH",
+        "SOWN",
+        "SOWND",
+        "SOWS",
+        "SPED",
+        "SPEK",
+        "SPEKBOOM",
+        "STEP",
+        "STOA",
+        "STOP",
+        "STOW",
+        "STOWP",
+        "STUM",
+        "STUMP",
+        "STUMPED",
+        "STUPE",
+        "STUPED",
+        "SUCK",
+        "SUKH",
+        "SUMP",
+        "SUNBED",
+        "SUNK",
+        "SUPE",
+        "SWAB",
+        "SWAM",
+        "SWAP",
+        "SWOOSH",
+        "SWOP",
+        "SWOT",
+        "SWOUN",
+        "SWOUND",
+        "SWUM",
+        "TEFF",
+        "TEFFS",
+        "TEFS",
+        "TEPA",
+        "THWACK",
+        "TOUK",
+        "TOUN",
+        "TOWN",
+        "TOWS",
+        "TOWSE",
+        "TOWSED",
+        "TUCK",
+        "TUMP",
+        "TUMPED",
+        "TUMPS",
+        "TUMS",
+        "TUND",
+        "TUPEK",
+        "TUPS",
+        "UMPED",
+        "UMPS",
+        "UNBE",
+        "UNBED",
+        "UNCO",
+        "UNCOMBED",
+        "UNCOOKED",
+        "UNDE",
+        "UPSTEP",
+        "USED",
+        "WACK",
+        "WACKO",
+        "WACKOS",
+        "WAHOO",
+        "WAHOOS",
+        "WAME",
+        "WAMED",
+        "WAMES",
+        "WAUK",
+        "WAWL",
+        "WAWS",
+        "WHAM",
+        "WHAMO",
+        "WHOA",
+        "WHOM",
+        "WHOOSH",
+        "WHOSO",
+        "WHUMP",
+        "WHUMPED",
+        "WHUMPS",
+        "WHUP",
+        "WHUPS",
+        "WOOS",
+        "WOOSH",
+        "WOTS",
+        "WOUND"
+      ],
+      "themeCoords": {
+        "BLAM": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "KABOOM": [
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "KAPOW": [
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "POOF": [
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "THWACK": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "WHOOSH": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "WHUMP": [
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      },
+      "themeEmojis": {
+        "BLAM": "🔵",
+        "KABOOM": "🔵",
+        "KAPOW": "🔵",
+        "POOF": "🔵",
+        "SOUNDEFFECTS": "🟡",
+        "THWACK": "🔵",
+        "WHOOSH": "🔵",
+        "WHUMP": "🔵"
+      },
+      "spangramCoords": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "makeFree": false
+    },
+    "spelling-bee": {
+      "date": "2027-01-12",
+      "id": 28222,
+      "center_letter": "r",
+      "outer_letters": "achmpy",
+      "pangrams": [
+        "pharmacy"
+      ],
+      "answers": [
+        "arch",
+        "army",
+        "array",
+        "carp",
+        "carry",
+        "char",
+        "charm",
+        "chary",
+        "cram",
+        "cramp",
+        "crampy",
+        "crap",
+        "crappy",
+        "haram",
+        "harm",
+        "harp",
+        "harpy",
+        "harry",
+        "mammary",
+        "maraca",
+        "march",
+        "marm",
+        "marry",
+        "myrrh",
+        "parch",
+        "parry",
+        "pharma",
+        "pram",
+        "pray",
+        "racy",
+        "ramp"
+      ],
+      "print_date": "2027-01-12",
+      "editor": "Sam Ezersky"
+    }
+  }
+}
