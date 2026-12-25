@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-14",
+  "id": 28019,
+  "center_letter": "r",
+  "outer_letters": "dhioty",
+  "pangrams": [
+    "thyroid"
+  ],
+  "answers": [
+    "dirt",
+    "dirty",
+    "door",
+    "dory",
+    "droid",
+    "horrid",
+    "horror",
+    "hydro",
+    "odor",
+    "riot",
+    "rood",
+    "root",
+    "roti",
+    "rotor",
+    "third",
+    "thirty",
+    "tori",
+    "torii",
+    "toro",
+    "toroid",
+    "torrid",
+    "tort",
+    "trio",
+    "trod",
+    "trot",
+    "troth",
+    "troy",
+    "tyro"
+  ],
+  "print_date": "2027-01-14",
+  "editor": "Sam Ezersky"
+}
