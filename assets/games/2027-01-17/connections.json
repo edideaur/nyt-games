@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-17",
+  "status": "OK",
+  "id": 1438,
+  "print_date": "2027-01-17",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "SOIL TYPES",
+      "cards": [
+        {
+          "content": "CLAY",
+          "position": 5
+        },
+        {
+          "content": "LOAM",
+          "position": 13
+        },
+        {
+          "content": "SAND",
+          "position": 3
+        },
+        {
+          "content": "SILT",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "title": "MENU BAR HEADINGS",
+      "cards": [
+        {
+          "content": "EDIT",
+          "position": 15
+        },
+        {
+          "content": "FILE",
+          "position": 0
+        },
+        {
+          "content": "VIEW",
+          "position": 7
+        },
+        {
+          "content": "WINDOW",
+          "position": 10
+        }
+      ]
+    },
+    {
+      "title": "BEER DESCRIPTORS",
+      "cards": [
+        {
+          "content": "CRAFT",
+          "position": 1
+        },
+        {
+          "content": "DRAFT",
+          "position": 4
+        },
+        {
+          "content": "IMPORTED",
+          "position": 8
+        },
+        {
+          "content": "SEASONAL",
+          "position": 12
+        }
+      ]
+    },
+    {
+      "title": "ENDING IN POSSESSIVE PRONOUNS",
+      "cards": [
+        {
+          "content": "EXAMINE",
+          "position": 6
+        },
+        {
+          "content": "FLOURS",
+          "position": 9
+        },
+        {
+          "content": "MEMPHIS",
+          "position": 2
+        },
+        {
+          "content": "WASHERS",
+          "position": 14
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}
