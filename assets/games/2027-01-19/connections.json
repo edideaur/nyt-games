@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-19",
+  "status": "OK",
+  "id": 1433,
+  "print_date": "2027-01-19",
+  "editor": "Wyna Liu",
+  "categories": [
+    {
+      "title": "SHOWS OFF, AS AN OUTFIT",
+      "cards": [
+        {
+          "content": "FLAUNTS",
+          "position": 14
+        },
+        {
+          "content": "MODELS",
+          "position": 11
+        },
+        {
+          "content": "ROCKS",
+          "position": 7
+        },
+        {
+          "content": "SPORTS",
+          "position": 4
+        }
+      ]
+    },
+    {
+      "title": "COMPETE IN A SUMMER OLYMPIC EVENT",
+      "cards": [
+        {
+          "content": "CYCLE",
+          "position": 1
+        },
+        {
+          "content": "DIVE",
+          "position": 6
+        },
+        {
+          "content": "SAIL",
+          "position": 9
+        },
+        {
+          "content": "WRESTLE",
+          "position": 15
+        }
+      ]
+    },
+    {
+      "title": "JAPANESE LOANWORDS",
+      "cards": [
+        {
+          "content": "FUTON",
+          "position": 8
+        },
+        {
+          "content": "HONCHO",
+          "position": 13
+        },
+        {
+          "content": "KARAOKE",
+          "position": 2
+        },
+        {
+          "content": "SAKE",
+          "position": 5
+        }
+      ]
+    },
+    {
+      "title": "ENDING IN TERMS FOR REAR END",
+      "cards": [
+        {
+          "content": "ALBUM",
+          "position": 3
+        },
+        {
+          "content": "COCKTAIL",
+          "position": 0
+        },
+        {
+          "content": "GRUMP",
+          "position": 10
+        },
+        {
+          "content": "HONEYBUNS",
+          "position": 12
+        }
+      ]
+    }
+  ],
+  "stream": "daily",
+  "tags": [
+    "variant:4x4"
+  ]
+}
